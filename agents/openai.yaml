@@ -1,0 +1,7 @@
+interface:
+  display_name: "TikTok Growth Video"
+  short_description: "TikTok内容测试、低播放诊断与AI带货视频方案"
+  default_prompt: "Use $tiktok-product-video to score my product, generate a Hook test matrix, and only expand the best hook into a TikTok product video."
+
+policy:
+  allow_implicit_invocation: true

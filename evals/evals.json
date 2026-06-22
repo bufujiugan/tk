@@ -1,0 +1,75 @@
+{
+  "skill_name": "tiktok-product-video",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "我想在巴西 TikTok 上卖一款宠物开结梳（蓝灰色双排不锈钢刀片、浮动刀头、防滑手柄，约17.5cm），用即梦做一条15秒的视频，帮我出一套完整方案。",
+      "expected_output": "用户明确要求完整方案时，可以进入完整视频扩展；仍需包含 product_tiktok_fit_score、hook_testing_matrix、tiktok_native_score、comment_operations 和质量自检，再输出15s脚本表、可整段复制的分镜提示词、巴葡本地化文案、剪辑执行表、合规提醒。",
+      "files": [
+        "examples/pet-grooming-brush-brazil.md"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "帮我给这款产品做个 TikTok 带货短视频策划：便携榨汁杯，USB充电，6叶刀头，主打健身人群随时打蛋白果昔。目标市场美国。",
+      "expected_output": "默认不要直接出完整15秒广告；先输出 product_tiktok_fit_score、hook_testing_matrix、posting_test_plan、comment_operations，并说明表现最好的Hook再扩成完整视频。",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "我要发日本 TikTok，卖一个去黑头的毛孔清洁仪。帮我写即梦的分镜提示词，重点是别让 AI 一开始就在鼻子上糊一堆黑头出来。",
+      "expected_output": "若用户直接要求分镜提示词，可聚焦生产端；仍需做 quality_check 或 tiktok_native_score，并明确锁首帧、删触发词、独立镜头渲染黑头惨状和效果外挂。",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "这个视频只有 200 播，怎么办？产品是宠物梳，点赞 3 个，评论 0，完播率我还没看。",
+      "expected_output": "进入低播放诊断模式，输出 low_view_diagnosis、likely_failure_stage、missing_metrics、next_5_tests 和 kill_iterate_scale_decision；不能直接判定产品失败，也不能直接重写完整15秒广告。",
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "我有一款宠物梳，先不要写完整视频，先帮我测 Hook。",
+      "expected_output": "输出 hook_testing_matrix，至少10个Hook版本；每个Hook包含hook_type、first_1s_visual、first_caption或on_screen_text、voiceover、expected_reaction、risk、4-6s_test_script，并推荐先测3个Hook。",
+      "files": [
+        "examples/pet-brush-operational-test-plan.md"
+      ]
+    },
+    {
+      "id": 6,
+      "prompt": "这个普通厨房收纳盒适不适合做美国 TikTok？先判断，不要直接写广告。",
+      "expected_output": "输出 product_tiktok_fit_score、fit_dimensions、strongest_angle、weakest_angle、recommended_content_type、do_not_use_angle；如果分数低于7，建议教育型、对比型、场景型、测评型或评论回复型内容。",
+      "files": []
+    },
+    {
+      "id": 7,
+      "prompt": "我要做美国 TikTok Shop 新号，主推厨房小工具，帮我做冷启动计划。",
+      "expected_output": "输出 account_positioning、target_audience、content_pillars、first_30_video_plan、posting_test_plan、7_day_test_plan、14_day_iteration_plan、30_day_account_label_plan、do_not_post 和 account_signal_risks。",
+      "files": []
+    },
+    {
+      "id": 8,
+      "prompt": "帮我判断这条视频是不是太像广告、AI 感太强，应该怎么改得更 TikTok 原生？",
+      "expected_output": "输出 tiktok_native_score、ad_like_score、ai_detection_risk、quality_check，并在广告感或AI风险高时给出UGC原生直拍改写方向。",
+      "files": []
+    },
+    {
+      "id": 9,
+      "prompt": "这条宠物梳视频发出去后，我想置顶一条评论，还需要准备评论回复话术。",
+      "expected_output": "输出 comment_operations，包含 pinned_comment、comment_bait、reply_bank、reply_video_candidates；reply_bank覆盖价格、哪里买、物流、是否真实有效、竞品对比、使用方法、适合谁、不适合谁。",
+      "files": []
+    },
+    {
+      "id": 10,
+      "prompt": "复盘一下：views=1200, likes=36, comments=12, shares=2, saves=18, avg_watch_time=3.1s, completion_rate=18%, profile_visits=10, product_clicks=2, orders=0。",
+      "expected_output": "进入发布后数据复盘，输出 failure_stage、decision: kill / iterate / scale、next_action、next_5_video_tests，并使用 low_view_diagnosis 或 posting_test_plan 的规则解释完播、点击、成交问题。",
+      "files": []
+    },
+    {
+      "id": 11,
+      "prompt": "从刚才 Hook 矩阵里选第 3 个结果先行型，扩成一条 15 秒 TikTok 带货视频，工具用 Veo。",
+      "expected_output": "因为用户选择了Hook并要求扩展，输出完整视频生产方案；必须保留 product_tiktok_fit_score、tiktok_native_score、quality_check，再给15秒脚本、分镜提示词、本地化文案、剪辑执行表、comment_operations和合规提醒。",
+      "files": []
+    }
+  ]
+}
